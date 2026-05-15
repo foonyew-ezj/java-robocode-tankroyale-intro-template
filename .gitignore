@@ -1,0 +1,5 @@
+# IntelliJ IDEA output directory
+/out/
+
+# Compiled Java class files
+*.class

@@ -1,0 +1,14 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="MyFirstBot" type="Application" factoryName="Application" singleton="false">
+    <classpathModifications>
+      <entry path="$PROJECT_DIR$/bots/lib/robocode-tankroyale-bot-api-1.0.2.jar" />
+    </classpathModifications>
+    <option name="MAIN_CLASS_NAME" value="MyFirstBot.MyFirstBot" />
+    <module name="java-robocode-tankroyale-intro-template" />
+    <selectedOptions>
+      <option name="environmentVariables" visible="false" />
+    </selectedOptions>
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/bots/MyFirstBot" />
+    <method v="2" />
+  </configuration>
+</component>

@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="robocode-tankroyale-bot-api">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bots/lib/robocode-tankroyale-bot-api-1.0.2.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="https://robocode.dev/api/java/index.html" />
+    </JAVADOC>
+    <SOURCES />
+  </library>
+</component>

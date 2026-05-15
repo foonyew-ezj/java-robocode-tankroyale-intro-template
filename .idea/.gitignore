@@ -1,0 +1,12 @@
+*
+
+!.gitignore
+!libraries
+!libraries/robocode_tankroyale_bot_api.xml
+!libraries/robocode_tankroyale_gui.xml
+!runConfigurations
+!runConfigurations/GUI.xml
+!runConfigurations/MyFirstBot.xml
+!misc.xml
+!modules.xml
+!vcs.xml
