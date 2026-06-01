@@ -1,0 +1,10 @@
+{
+  "name": "Broken Wall Bot",
+  "version": "1.0",
+  "authors": ["Foon Yew Evening Class"],
+  "description": "练习用：撞墙后没有正确离开墙壁（故意写错，供集体 Debug）。",
+  "homepage": "https://github.com/foonyew-ezj/java-robocode-tankroyale-intro-template",
+  "countryCodes": ["my"],
+  "platform": "JVM",
+  "programmingLang": "Java 25"
+}

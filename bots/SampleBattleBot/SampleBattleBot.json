@@ -1,0 +1,10 @@
+{
+  "name": "Sample Battle Bot",
+  "version": "1.0",
+  "authors": ["Foon Yew Evening Class"],
+  "description": "第四课集大成参考 Bot：移动、瞄准、按距离开火、炮管热量与受击/撞墙反应。",
+  "homepage": "https://github.com/foonyew-ezj/java-robocode-tankroyale-intro-template",
+  "countryCodes": ["my"],
+  "platform": "JVM",
+  "programmingLang": "Java 25"
+}

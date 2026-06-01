@@ -1,0 +1,10 @@
+{
+  "name": "Jammed Gun Bot",
+  "version": "1.0",
+  "authors": ["Foon Yew Evening Class"],
+  "description": "练习用：扫到敌人却打不出子弹（故意写错，供集体 Debug）。",
+  "homepage": "https://github.com/foonyew-ezj/java-robocode-tankroyale-intro-template",
+  "countryCodes": ["my"],
+  "platform": "JVM",
+  "programmingLang": "Java 25"
+}
